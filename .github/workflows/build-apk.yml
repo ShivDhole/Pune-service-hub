@@ -1,0 +1,45 @@
+name: Build Pune Service Hub APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Extract project
+        run: |
+          mkdir app
+          unzip -o *.zip -d app
+
+      - name: Create Android files
+        working-directory: app/pune_service_hub
+        run: flutter create . --platforms=android --org com.puneservicehub --project-name pune_service_hub
+
+      - name: Get packages
+        working-directory: app/pune_service_hub
+        run: flutter pub get
+
+      - name: Build APK
+        working-directory: app/pune_service_hub
+        run: flutter build apk --release
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Pune-Service-Hub-APK
+          path: app/pune_service_hub/build/app/outputs/flutter-apk/app-release.apk

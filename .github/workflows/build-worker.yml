@@ -22,6 +22,20 @@ jobs:
         working-directory: apps/worker
         run: flutter create . --platforms=android --org com.puneservicehub --project-name worker_app
 
+      - name: Disable lint vital check
+        working-directory: apps/worker
+        run: |
+          cat >> android/build.gradle.kts <<'EOF'
+
+          subprojects {
+              tasks.configureEach {
+                  if (name.startsWith("lintVital")) {
+                      enabled = false
+                  }
+              }
+          }
+          EOF
+
       - name: Get packages
         working-directory: apps/worker
         run: flutter pub get

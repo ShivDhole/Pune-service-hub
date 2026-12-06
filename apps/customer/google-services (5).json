@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "857154263168",
+    "project_id": "pune-service-hub",
+    "storage_bucket": "pune-service-hub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857154263168:android:f94c00548090b8cec16e65",
+        "android_client_info": {
+          "package_name": "com.punehub.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5xxp5wYSL7zeI6TSjGm8PbEYME_DlOsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857154263168:android:7fa8bea95b4c790fc16e65",
+        "android_client_info": {
+          "package_name": "com.puneservicehub.customer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5xxp5wYSL7zeI6TSjGm8PbEYME_DlOsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857154263168:android:5405d936564ed3d5c16e65",
+        "android_client_info": {
+          "package_name": "com.puneservicehub.pune_service_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5xxp5wYSL7zeI6TSjGm8PbEYME_DlOsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
